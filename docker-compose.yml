@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: ecocollect-mysql
+    restart: always
+    environment:
+      # Usar variables de entorno para las contraseñas
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD} 
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "3306:3306"
+    volumes:
+      # Mantenemos el volumen de datos (que NO subiremos a GitHub)
+      - ./mysql_data:/var/lib/mysql
+      # AGREGAMOS: Mapeo para el script de inicialización
+      - ./db_scripts:/docker-entrypoint-initdb.d

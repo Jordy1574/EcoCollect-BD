@@ -1,0 +1,3 @@
+# ¡CRÍTICO! Ignorar los datos reales de Docker y las contraseñas
+mysql_data/
+.env
