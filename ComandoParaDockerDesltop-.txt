@@ -1,0 +1,4 @@
+Bajar Servico: docker-compose down -v  
+Subir Servicio: docker-compose up -d    
+
+Para actualizar: docker exec ecocollect-mysql mysqldump -u root -pecopassword ecocollect > db_scripts/init.sql
