@@ -88,6 +88,8 @@ CREATE TABLE `usuarios` (
   `password` varchar(255) NOT NULL,
   `rol` enum('ADMIN','CLIENTE','RECOLECTOR') NOT NULL,
   `telefono` varchar(255) DEFAULT NULL,
+  `nivel` varchar(50) DEFAULT NULL,
+  `puntos` int NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `UKkfsp0s1tflm1cwlj8idhqsad0` (`email`)
 ) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
